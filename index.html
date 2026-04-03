@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan | Romeo & Juliet</title>
+    <!-- SEO Optimization -->
+    <meta name="description" content="Digital Wedding Invitation of Romeo & Juliet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Meow+Script&display=swap"
+        rel="stylesheet">
+    <!-- Boxicons (Minimalist Icons) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="locked">
+
+    <!-- Cover Page -->
+    <div id="cover-page" class="cover-page">
+        <div class="cover-content">
+            <h3 class="subtitle">The Wedding Of</h3>
+            <h1 class="title">Romeo <br><span class="ampersand-cover">&amp;</span><br> Juliet</h1>
+            <div class="guest-info">
+                <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+                <div class="guest-name">Tamu Undangan Pribadi</div>
+            </div>
+            <button id="btn-open" class="btn btn-primary">
+                <i class='bx bx-envelope-open'></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- YouTube Music Player (Hidden Container) -->
+    <div id="player-container"></div>
+    <!-- Floating Music Control -->
+    <button id="music-control" class="music-control hidden" aria-label="Toggle Music">
+        <i class='bx bx-disc rotate-anim' id="music-icon"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section parallax">
+            <div id="particles" class="particles-container"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content animate-slide-up">
+                <p class="hero-subtitle">We Are Getting Married</p>
+                <h2 class="hero-title">Romeo & Juliet</h2>
+                <p class="hero-date">Selasa, 14 Februari 2028</p>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section id="couple" class="couple section bg-beige relative">
+            <!-- Decorative Corner Ornaments -->
+            <div class="ornament ornament-top-left"></div>
+            <div class="ornament ornament-bottom-right"></div>
+
+            <div class="container text-center">
+                <h2 class="section-title animate-fade-in">Mempelai</h2>
+                <div class="couple-grid">
+                    <div class="groom animate-slide-right">
+                        <div class="img-wrapper">
+                            <img src="img/groom.png" alt="Romeo Montague" loading="lazy" class="couple-img vector">
+                        </div>
+                        <h3 class="couple-name">Romeo Montague, S.Kom.</h3>
+                        <p class="couple-parents">Putra dari Bapak Montague & Ibu Montague</p>
+                        <a href="https://instagram.com" target="_blank" class="social-link"><i
+                                class='bx bxl-instagram'></i> @romeomont</a>
+                    </div>
+                    <div class="ampersand-symbol animate-fade-in">&amp;</div>
+                    <div class="bride animate-slide-left">
+                        <div class="img-wrapper">
+                            <img src="img/bride.png" alt="Juliet Capulet" loading="lazy" class="couple-img vector">
+                        </div>
+                        <h3 class="couple-name">Juliet Capulet, S.E.</h3>
+                        <p class="couple-parents">Putri dari Bapak Capulet & Ibu Capulet</p>
+                        <a href="https://instagram.com" target="_blank" class="social-link"><i
+                                class='bx bxl-instagram'></i> @julietcap</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section id="countdown-section" class="countdown-section section bg-white">
+            <div class="container text-center">
+                <h2 class="section-title animate-fade-in">Menuju Hari Bahagia</h2>
+                <div id="countdown" class="countdown-grid animate-slide-up">
+                    <div class="cd-box"><span id="cd-days">-</span><small>Hari</small></div>
+                    <div class="cd-box"><span id="cd-hours">-</span><small>Jam</small></div>
+                    <div class="cd-box"><span id="cd-mins">-</span><small>Menit</small></div>
+                    <div class="cd-box"><span id="cd-secs">-</span><small>Detik</small></div>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <!-- Save to Calendar Interactivity -->
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Romeo+%26+Juliet&dates=20280214T010000Z/20280214T070000Z&details=Kehadiran+Anda+adalah+anugerah.&location=Masjid+Raya+Kota"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-outline animate-slide-up">
+                        <i class='bx bx-calendar-plus'></i> Simpan ke Kalender Anda
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Details -->
+        <section id="events" class="events section bg-beige">
+            <div class="container text-center">
+                <h2 class="section-title animate-fade-in">Detail Acara</h2>
+                <div class="events-grid">
+                    <div class="event-card animate-slide-up">
+                        <i class='bx bx-ring event-icon'></i>
+                        <h3 class="event-title">Akad Nikah</h3>
+                        <p class="event-time">08:00 WIB - 10:00 WIB</p>
+                        <p class="event-date">Selasa, 14 Februari 2028</p>
+                        <p class="event-location" style="margin-top: 1rem;">Masjid Raya Kota<br>Jl. Pahlawan No. 1, Kota
+                            Impian</p>
+                    </div>
+                    <div class="event-card animate-slide-up" style="transition-delay: 0.2s;">
+                        <i class='bx bx-party event-icon'></i>
+                        <h3 class="event-title">Resepsi</h3>
+                        <p class="event-time">11:00 WIB - Selesai</p>
+                        <p class="event-date">Selasa, 14 Februari 2028</p>
+                        <p class="event-location" style="margin-top: 1rem;">Grand Ballroom Hotel Impian<br>Jl. Pahlawan
+                            No. 2, Kota Impian</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map & Location -->
+        <section id="location" class="location section bg-white">
+            <div class="container text-center">
+                <h2 class="section-title animate-fade-in">Lokasi Acara</h2>
+                <div class="map-container animate-fade-in">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15843.51864817478!2d106.82084!3d-6.1753924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764b12d%3A0x3d2ad6e1e0e9bcc8!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                        width="100%" height="400"
+                        style="border:0; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Peta Lokasi Acara"></iframe>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <a href="https://maps.google.com/?q=Monumen+Nasional" target="_blank"
+                        class="btn btn-primary animate-slide-up">
+                        <i class='bx bx-map-alt'></i> Arahkan di Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Story -->
+        <section id="story" class="story section bg-beige">
+            <div class="container">
+                <h2 class="section-title text-center animate-fade-in">Kisah Kita</h2>
+                <div class="timeline">
+                    <div class="timeline-item animate-slide-right">
+                        <div class="timeline-dot"></div>
+                        <h3 class="timeline-date">Perta Kali Bertemu (2020)</h3>
+                        <p>Kami pertama kali bertemu di bangku kuliah, sebuah perkenalan sederhana yang menjadi awal
+                            dari segalanya.</p>
+                    </div>
+                    <div class="timeline-item animate-slide-left">
+                        <div class="timeline-dot"></div>
+                        <h3 class="timeline-date">Menjalin Hubungan (2022)</h3>
+                        <p>Setelah sekian lama berteman, kami akhirnya memutuskan untuk menjalin hubungan yang lebih
+                            serius.</p>
+                    </div>
+                    <div class="timeline-item animate-slide-right">
+                        <div class="timeline-dot"></div>
+                        <h3 class="timeline-date">Lamaran (2027)</h3>
+                        <p>Pada sebuah malam yang indah, sebuah cincin menjadi simbol komitmen kami untuk melangkah ke
+                            jenjang pernikahan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery section bg-white">
+            <div class="container-full text-center">
+                <h2 class="section-title animate-fade-in">Memori Indah</h2>
+                
+                <div class="gallery-container animate-fade-in">
+                    <div class="gallery-track">
+                        <!-- First Set (10 items) -->
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery1.png')"><img src="img/gallery1.png" alt="Memori 1" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery2.png')"><img src="img/gallery2.png" alt="Memori 2" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery3.png')"><img src="img/gallery3.png" alt="Memori 3" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery4.png')"><img src="img/gallery4.png" alt="Memori 4" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery5.png')"><img src="img/gallery5.png" alt="Memori 5" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery6.png')"><img src="img/gallery6.png" alt="Memori 6" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery7.png')"><img src="img/gallery7.png" alt="Memori 7" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery8.png')"><img src="img/gallery8.png" alt="Memori 8" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery9.png')"><img src="img/gallery9.png" alt="Memori 9" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery10.png')"><img src="img/gallery10.png" alt="Memori 10" loading="lazy"></div>
+                        <!-- Second Set (for infinite scroll) -->
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery1.png')"><img src="img/gallery1.png" alt="Memori 1" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery2.png')"><img src="img/gallery2.png" alt="Memori 2" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery3.png')"><img src="img/gallery3.png" alt="Memori 3" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery4.png')"><img src="img/gallery4.png" alt="Memori 4" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery5.png')"><img src="img/gallery5.png" alt="Memori 5" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery6.png')"><img src="img/gallery6.png" alt="Memori 6" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery7.png')"><img src="img/gallery7.png" alt="Memori 7" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery8.png')"><img src="img/gallery8.png" alt="Memori 8" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery9.png')"><img src="img/gallery9.png" alt="Memori 9" loading="lazy"></div>
+                        <div class="gallery-item-scroll" onclick="openLightbox('img/gallery10.png')"><img src="img/gallery10.png" alt="Memori 10" loading="lazy"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Gift Section (NEW) -->
+        <section id="gift" class="gift section bg-beige">
+            <div class="container text-center">
+                <h2 class="section-title animate-fade-in">Wedding Gift</h2>
+                <p class="mb-4 animate-slide-up" style="max-width: 600px; margin: 0 auto 2rem;">Bagi Bapak/Ibu/Saudara/i
+                    yang ingin memberikan tanda kasih untuk kami, dapat melalui pesan di bawah ini:</p>
+
+                <div class="gift-grid animate-slide-up">
+                    <!-- Bank BCA -->
+                    <div class="gift-card">
+                        <i class='bx bxl-mastercard gift-icon'></i>
+                        <h3>Bank BCA</h3>
+                        <p class="account-number" id="rek-bca">1234567890</p>
+                        <p class="account-name">a.n. Romeo Montague</p>
+                        <button type="button" class="btn btn-outline btn-sm btn-copy"
+                            onclick="copyToClipboard('1234567890')">
+                            <i class='bx bx-copy'></i> Copy Rekening
+                        </button>
+                    </div>
+                    <!-- Bank Mandiri -->
+                    <div class="gift-card">
+                        <i class='bx bxl-visa gift-icon'></i>
+                        <h3>Bank Mandiri</h3>
+                        <p class="account-number" id="rek-mandiri">0987654321</p>
+                        <p class="account-name">a.n. Juliet Capulet</p>
+                        <button type="button" class="btn btn-outline btn-sm btn-copy"
+                            onclick="copyToClipboard('0987654321')">
+                            <i class='bx bx-copy'></i> Copy Rekening
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & Wishes -->
+        <section id="rsvp" class="rsvp section bg-white">
+            <div class="container">
+                <div class="rsvp-wrapper animate-slide-up">
+                    <h2 class="section-title text-center">RSVP & Ucapan</h2>
+                    <p class="text-center mb-4">Kehadiran dan doa restu Anda adalah anugerah terindah bagi kami.</p>
+
+                    <form id="rsvp-form" class="rsvp-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" required placeholder="Masukkan nama Anda">
+                            <small class="error-msg" id="name-error">Nama tidak boleh kosong</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="attendance">Konfirmasi Kehadiran *</label>
+                            <select id="attendance" name="attendance" required>
+                                <option value="" disabled selected>Pilih Kehadiran...</option>
+                                <option value="Hadir">Ya, Saya akan hadir</option>
+                                <option value="Tidak Hadir">Maaf, tidak bisa hadir</option>
+                            </select>
+                            <small class="error-msg" id="attendance-error">Silakan pilih kehadiran</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ucapan & Doa *</label>
+                            <textarea id="message" name="message" rows="4" required
+                                placeholder="Tuliskan harapan dan doa untuk kami"></textarea>
+                            <small class="error-msg" id="msg-error">Ucapan tidak boleh kosong</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class='bx bx-send'></i> Kirim Ucapan
+                        </button>
+                    </form>
+
+                    <div class="wishes-container mt-5">
+                        <h3 class="wishes-title">Pesan dari Teman & Keluarga</h3>
+                        <div id="wishes-list" class="wishes-list">
+                            <!-- Wishes will be injected here by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container text-center">
+                <h2>Romeo & Juliet</h2>
+                <p>Terima kasih atas doa dan restu Anda.</p>
+                <div class="footer-credit">
+                    <p>&copy; 2028 Undangan Pernikahan. Built with <i class='bx bxs-heart' style="color: #ff6b6b"></i>
+                        for you.</p>
+                </div>
+                <br><br><br> <!-- Space for bottom nav -->
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="bottom-nav hidden" id="bottom-nav">
+        <a href="#hero" class="nav-item active" aria-label="Home">
+            <i class='bx bx-home-heart'></i>
+            <span>Home</span>
+        </a>
+        <a href="#couple" class="nav-item" aria-label="Mempelai">
+            <i class='bx bx-user'></i>
+            <span>Mempelai</span>
+        </a>
+        <a href="#events" class="nav-item" aria-label="Acara">
+            <i class='bx bx-calendar-heart'></i>
+            <span>Acara</span>
+        </a>
+        <a href="#gallery" class="nav-item" aria-label="Galeri">
+            <i class='bx bx-images'></i>
+            <span>Galeri</span>
+        </a>
+        <a href="#rsvp" class="nav-item" aria-label="Ucapan">
+            <i class='bx bx-message-rounded-dots'></i>
+            <span>Ucapan</span>
+        </a>
+    </nav>
+
+    <!-- Lightbox for Gallery Preview -->
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+        <span class="lightbox-close" onclick="closeLightbox()" aria-label="Tutup Preview">&times;</span>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Image Preview">
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <i class='bx bx-check-circle'></i> <span id="toast-msg">Notificaton Message</span>
+    </div>
+
+    <!-- YouTube API Script -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <!-- Custom JS module -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
